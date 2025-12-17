@@ -38,6 +38,7 @@ This project, titled "Superstore Sales Data Analysis" contains data analysis and
 # Data Analytical Queries
 - The data analytics for the data were formed, and SQL queries were scripted for getting the required data
 - The following were the analytics that were queried and presented
+
 **Basic Exploratory Data Analysis (EDA)**
   1. Total order, total orders, total customers, total products, total Sales?
   2. Top 10 Cities generating the highest sales?
@@ -49,6 +50,7 @@ This project, titled "Superstore Sales Data Analysis" contains data analysis and
   8. What is the monthly trend of sales?
   9. Average duration between ordering & shipping?
   10. Company sales performance over the years
+
 **Superstore Business Reporting**
   1. Which customers spent the most? (Top Customers)
   2. Customer Segmentation: Which segment is most profitable?
@@ -56,7 +58,8 @@ This project, titled "Superstore Sales Data Analysis" contains data analysis and
   4. Which shipping mode has the highest delivery time?
   5. Year-over-year (YoY) sales growth trend
   6. Month Over Month (MoM) Growth trend
-  **Superstore Business Strategy & Optimization**
+
+**Superstore Business Strategy & Optimization**
   1. What is the Customer Lifetime Value (CLV) for each customer?
   2. Which product needs a price increase (high demand + low profit)?
   3. Basket Analysis: Which products are often ordered together? (Order ID–level analysis)
@@ -67,9 +70,10 @@ This project, titled "Superstore Sales Data Analysis" contains data analysis and
   8. Contribution Margin: Sales % contribution of each category to total revenue?
   9. Pareto Analysis: Top 20% customers contributing to 80% sales?
   10. RFM Analysis (Recency, Frequency, Monetary) in SQL.
-  **Superstore Advance Reporting**
-  1. Identify best best-performing city for each region
-  2. Identify worst worst-performing city region-wise based on sales.
+
+**Superstore Advance Reporting**
+  1. Identify the best-performing city for each region
+  2. Identify the worst-performing city region-wise based on sales.
   3. What are the top products driving overall company Sales?
   4. Delivery performance score by region.
   5. Customer distribution: Largest customer clusters by city/segment.
